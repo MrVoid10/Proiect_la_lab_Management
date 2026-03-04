@@ -11,6 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (taskText === "") {
             alert("Introdu o sarcină validă!");
+            alert("alerta de cod modificat");
             return;
         }
 
@@ -37,6 +38,5 @@ document.addEventListener("DOMContentLoaded", () => {
         taskList.appendChild(li);
 
         input.value = "";
-    }
-
+    }    
 });
