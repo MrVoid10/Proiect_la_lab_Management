@@ -56,6 +56,7 @@ li {
     border-radius: 5px;
 }
 
+
 .completed {
     text-decoration: line-through;
     color: gray;
